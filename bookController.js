@@ -35,6 +35,7 @@ function create(req, res) {
         author : body.author,
         year : body.year
     }
+    books.push(newBook);
     res.json(newBook);
 
 }
